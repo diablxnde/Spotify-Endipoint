@@ -1,0 +1,9 @@
+{
+  "name": "spotify-now-playing-diablxnde",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Endpoint 'Tocando Agora' do Spotify para o overlay Diabo (@diablxnde).",
+  "engines": {
+    "node": "20.x"
+  }
+}
